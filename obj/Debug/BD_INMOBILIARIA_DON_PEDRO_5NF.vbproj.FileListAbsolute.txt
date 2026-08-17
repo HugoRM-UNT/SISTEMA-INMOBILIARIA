@@ -1,0 +1,16 @@
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.vbproj.AssemblyReference.cache
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.MenuPrincipal.resources
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.Resources.resources
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.vbproj.GenerateResource.cache
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.vbproj.CoreCompileInputs.cache
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\bin\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.exe.config
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\bin\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.exe
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\bin\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.pdb
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\bin\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.xml
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.exe
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.xml
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.pdb
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.AdministracionReportes.resources
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.Operacion.resources
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.Inmueble.resources
+C:\Users\rebaz\source\repos\BD_INMOBILIARIA_DON_PEDRO_5NF\obj\Debug\BD_INMOBILIARIA_DON_PEDRO_5NF.GestionLegal.resources
